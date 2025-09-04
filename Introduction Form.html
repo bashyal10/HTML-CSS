@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form action="#" method="get">
+    <label for="first-name">First Name:</label>
+    <input type="text" id="first-name" name="first-name" placeholder="First name"><br><br>
+
+    <label for="middle-name">Middle Name:</label>
+    <input type="text" id="middle-name" name="middle-name" placeholder="Middle name"><br><br>
+
+    <label for="last-name">Last Name:</label>
+    <input type="text" id="last-name" name="last-name" placeholder="Last name"><br><br>
+
+    <label for="phone">Phone No:</label>
+    <input type="text" id="phone" name="phone"><br><br>
+
+    <div class="gender-group" style="display: inline-flex; gap: 10px; align-items: center;  margin-bottom: 10px;">
+      <label>Gender:</label><br>
+    <input type="radio" name="gender" id="male" value="male" checked>
+    <label for="male">Male</label>
+
+    <input type="radio" name="gender" id="female" value="female">
+    <label for="female">Female</label>
+
+    <input type="radio" name="gender" id="other" value="other">
+    <label for="other">Other</label><br><br>
+    </div>
+
+    <label for="eligible">Are you eligible:</label>
+    <input type="checkbox" id="eligible" name="eligible"><br><br>
+
+    <label for="semester">Enter Your Semester:</label>
+    <select name="semester" id="semester">
+      <option value="">-- Select Semester --</option>
+      <option value="first">First Semester</option>
+      <option value="second">Second Semester</option>
+      <option value="third">Third Semester</option>
+      <option value="fourth">Fourth Semester</option>
+      <option value="fifth">Fifth Semester</option>
+      <option value="sixth">Sixth Semester</option>
+      <option value="seventh">Seventh Semester</option>
+    </select><br><br>
+
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
